@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:element name="INSTAT">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="Envelope" minOccurs="1" maxOccurs="1">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="EnvelopeId" type="xs:string" minOccurs="1" maxOccurs="1"/>
+                            <xs:element name="DateTimeInfo" minOccurs="1" maxOccurs="1">
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <xs:element name="Date" type="xs:string" minOccurs="1" maxOccurs="1"/>
+                                        <xs:element name="Time" type="xs:string" minOccurs="1" maxOccurs="1"/>
+                                    </xs:sequence>
+                                </xs:complexType>
+                            </xs:element>
+                            <xs:element name="Party" minOccurs="1" maxOccurs="1">
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <xs:element name="PartyType" type="xs:string" minOccurs="1" maxOccurs="1"/>
+                                        <xs:element name="PartyRole" type="xs:string" minOccurs="1" maxOccurs="1"/>
+                                        <xs:element name="PartyId" type="xs:string" minOccurs="1" maxOccurs="1"/>
+                                        <xs:element name="PartyName" type="xs:string" minOccurs="1" maxOccurs="1"/>
+                                        <xs:element name="SoftwareUsed" type="xs:string" minOccurs="1" maxOccurs="1"/>
+                                    </xs:sequence>
+                                </xs:complexType>
+                            </xs:element>
+                            <xs:element name="Declaration" minOccurs="1" maxOccurs="1">
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <xs:element name="DeclarationId" type="xs:string" minOccurs="1" maxOccurs="1"/>
+                                        <xs:element name="ReferencePeriod" type="xs:string" minOccurs="1" maxOccurs="1"/>
+                                        <xs:element name="PSIId" type="xs:string" minOccurs="1" maxOccurs="1"/>
+                                        <xs:element name="FunctionCode" type="xs:string" minOccurs="1" maxOccurs="1"/>
+                                        <xs:element name="DeclarationTypeCode" type="xs:string" minOccurs="1" maxOccurs="1"/>
+                                        <xs:element name="FlowCode" type="xs:string" minOccurs="1" maxOccurs="1"/>
+                                        <xs:element name="CurrencyCode" type="xs:string" minOccurs="1" maxOccurs="1"/>
+                                        <xs:element name="InvoicedNumber" type="xs:string" minOccurs="1" maxOccurs="1"/>
+                                        <xs:element name="StatisticalProcedureCode" type="xs:string" minOccurs="1" maxOccurs="1"/>
+                                        <xs:element name="PartnerId" type="xs:string" minOccurs="1" maxOccurs="1"/>
+                                        <xs:element name="InvoicedAmount" type="xs:string" minOccurs="1" maxOccurs="1"/>
+                                        <xs:element name="ModeOfTransportCode" type="xs:string" minOccurs="1" maxOccurs="1"/>
+                                        <xs:element name="RegionCode" type="xs:string" minOccurs="1" maxOccurs="1"/>
+                                        <xs:element name="CountryOfOriginCode" type="xs:string" minOccurs="1" maxOccurs="1"/>
+                                        <xs:element name="MSConsDestCode" type="xs:string" minOccurs="1" maxOccurs="1"/>
+                                        <xs:element name="NetMass" type="xs:string" minOccurs="1" maxOccurs="1"/>
+                                        <xs:element name="QuantityInSU" type="xs:string" minOccurs="1" maxOccurs="1"/>
+                                        <xs:element name="ItemNumber" type="xs:string" minOccurs="1" maxOccurs="1"/>
+                                    </xs:sequence>
+                                </xs:complexType>
+                            </xs:element>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+</xs:schema>

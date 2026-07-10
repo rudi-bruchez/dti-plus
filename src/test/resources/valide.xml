@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<INSTAT>
+  <Envelope>
+    <EnvelopeId>ENV1</EnvelopeId>
+    <DateTimeInfo>
+      <Date>2024-01-15</Date>
+      <Time>12:34:56</Time>
+    </DateTimeInfo>
+    <Party>
+      <PartyType>PSI</PartyType>
+      <PartyRole>sender</PartyRole>
+      <PartyId>FR12345678932</PartyId>
+      <PartyName>TESTPARTY</PartyName>
+      <SoftwareUsed>DTI_PLUS</SoftwareUsed>
+    </Party>
+    <Declaration>
+      <DeclarationId>123456</DeclarationId>
+      <ReferencePeriod>2024-01</ReferencePeriod>
+      <PSIId>FR12345678932</PSIId>
+      <FunctionCode>O</FunctionCode>
+      <DeclarationTypeCode>1</DeclarationTypeCode>
+      <FlowCode>A</FlowCode>
+      <CurrencyCode>EUR</CurrencyCode>
+      <InvoicedNumber>INV001</InvoicedNumber>
+      <StatisticalProcedureCode>123</StatisticalProcedureCode>
+      <PartnerId>FR12345678932</PartnerId>
+      <InvoicedAmount>100</InvoicedAmount>
+      <ModeOfTransportCode>1</ModeOfTransportCode>
+      <RegionCode>01</RegionCode>
+      <CountryOfOriginCode>FR</CountryOfOriginCode>
+      <MSConsDestCode>FR</MSConsDestCode>
+      <NetMass>1000</NetMass>
+      <QuantityInSU>1</QuantityInSU>
+      <ItemNumber>1</ItemNumber>
+    </Declaration>
+  </Envelope>
+</INSTAT>

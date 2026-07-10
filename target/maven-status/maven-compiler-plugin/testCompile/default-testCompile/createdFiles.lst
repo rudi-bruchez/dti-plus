@@ -1,0 +1,7 @@
+com\babaluga\dtiplus\validation\ValidatorTest.class
+com\babaluga\dtiplus\cli\CliTest.class
+com\babaluga\dtiplus\xml\XmlPipelineTest.class
+com\babaluga\dtiplus\MainTest.class
+com\babaluga\dtiplus\validation\rules\EnvelopeIdRuleTest.class
+com\babaluga\dtiplus\model\ModelTest.class
+com\babaluga\dtiplus\reference\ReferenceHelpersTest.class
